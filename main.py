@@ -21,14 +21,14 @@ WATER_G = 600
 STEEP_H = 16
 DILUTE = "1:2"
 GRIND = "coarse"
-SECRET = "16h not 24h; longer pulls bitterness"
+SECRET = "2g salt cuts bitterness"
 
 
 def recipe() -> str:
     """Compose the recipe line and keep it inside the character cap."""
     text = (
         f"Cold brew concentrate: {COFFEE_G}g {GRIND} coffee + {WATER_G}g cold "
-        f"water (1:6), stir. Steep {STEEP_H}h, paper-filter, never squeeze. "
+        f"water (1:6), stir. Steep {STEEP_H}h room temp, paper-filter, never squeeze. "
         f"Dilute {DILUTE} over ice. Secret: {SECRET}."
     )
     if len(text) > MAX_CHARS:

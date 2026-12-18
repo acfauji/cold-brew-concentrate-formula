@@ -7,7 +7,7 @@
 A tiny program that writes one home cold brew concentrate recipe (at most 180
 characters) for a brewer with a kitchen scale, a jar, a filter and basic tools:
 
-> Cold brew concentrate: 100g coarse coffee + 600g cold water (1:6), stir. Steep 16h, paper-filter, never squeeze. Dilute 1:2 over ice. Secret: 16h not 24h; longer pulls bitterness.
+> Cold brew concentrate: 100g coarse coffee + 600g cold water (1:6), stir. Steep 16h room temp, paper-filter, never squeeze. Dilute 1:2 over ice. Secret: 2g salt cuts bitterness.
 
 It gives exact grams of coffee and water, a grind cue, a steep time, a
 dilution ratio and one pro secret that keeps the cup free of bitterness.
